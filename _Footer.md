@@ -1,1 +1,1 @@
-Copyright © 2022 Disgester | Powered by XVIID
+Copyright © 2022 [Disgester](https://github.com/officialxviid/disgester) | Powered by [XVIID](https://xviid.net)
