@@ -1,13 +1,10 @@
-<h1 align="center">
-  <a href="https://github.com/officialxviid/disgester">
+<p align="center">
+  <a align="center" href="https://github.com/officialxviid/disgester">
     <img src="https://github.com/officialxviid/disgester/blob/master/logo-horizontal.png?raw=true" width="250"/>
   </a>
-  <br>
-  Disgester
-</h1>
+</p>
 
-<h4 align="center">Collect all vendors in one package</h4>
-<h5 align="center">Powered by <a href="https://xviid.net" target="_blank">XVIID</a></h5>
+<p align="center">Collect all vendors in one package</p>
 
 <p align="center">
   <a href="https://github.com/officialxviid/disgester/releases" rel="nofollow">
@@ -26,3 +23,5 @@ You can easily manage bundles in your application using this package. Simply run
 <p align="center">
   <a href="https://github.com/officialxviid/disgester/wiki/Getting-Started">Getting started</a>&nbsp;|&nbsp;<a href="https://github.com/officialxviid/disgester/wiki/Plugin-Lists">Plugins</a>&nbsp;|&nbsp;<a href="https://github.com/officialxviid/disgester/wiki/Template-Lists">Templates</a>&nbsp;|&nbsp;<a href="https://github.com/officialxviid/disgester/blob/master/LICENSE">License</a>
 </p>
+
+<p align="center">Powered by <a href="https://xviid.net" target="_blank">XVIID</a></p>
