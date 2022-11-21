@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<p align="center">Collect all vendors in one package</p>
+<p align="center">Collect all in one package</p>
 
 <p align="center">
   <a href="https://github.com/officialxviid/disgester/releases" rel="nofollow">
