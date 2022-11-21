@@ -1,13 +1,11 @@
-<h1 align="center">
+<p align="center">
   <a href="https://animejs.com">
     <img src="https://github.com/officialxviid/disgester/blob/master/logo-horizontal.png?raw=true" width="250"/>
   </a>
-  <br>
-  Disgester
-</h1>
+</p>
 
-<h4 align="center">Collect all vendors in one package</h4>
-<h5 align="center">Powered by <a href="https://xviid.net" target="_blank">XVIID</a></h5>
+<p align="center">Collect all vendors in one package</p>
+<p align="center">Powered by <a href="https://xviid.net" target="_blank">XVIID</a></p>
 
 <p align="center">
   <a href="https://github.com/officialxviid/disgester/releases" rel="nofollow">
