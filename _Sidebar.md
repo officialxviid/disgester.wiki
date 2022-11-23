@@ -1,3 +1,9 @@
+<h3>More Packages</h3>
+
+<a>CI4Favicon</a>
+<br>
+<a>CI4SEO</a>
+
 <b>More Packages<b>
 
 [![CI4Favicon](https://img.shields.io/static/v1?label=officialxviid&logo=github&message=ci4favicon)](https://github.com/officialxviid/ci4favicon)
