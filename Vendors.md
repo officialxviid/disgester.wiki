@@ -193,17 +193,19 @@
             </td>
         </tr>
         <tr>
-            <td style="height:14.5pt;">
-                Codemirror
-            </td>
-            <td>
-                6.0.1
-            </td>
-            <td>
-                codemirror
-            </td>
+            <td style="height:14.5pt;">Codemirror</td>
+            <td>6.0.1</td>
+            <td>codemirror</td>
             <td>
                 <a href="https://github.com/codemirror/basic-setup">Repository</a> | <a href="https://codemirror.net/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">Colorlib Medical</td>
+            <td>4.4.2</td>
+            <td>colorlib-medical</td>
+            <td>
+                <a href="https://github.com/ColorlibHQ/cl-medical">Repository </a>| <a href="https://preview.colorlib.com/theme/medical/">Homepage</a>
             </td>
         </tr>
         <tr>
