@@ -10,6 +10,12 @@
 <br>
 [![Trakteer](https://img.shields.io/static/v1?label=Trakteer&message=xviid&color=ffffff&labelColor=DB2935)](https://trakteer.id/xviid)
 
+<b>Need Help?<b>
+
+[![Support](https://img.shields.io/badge/Support-support%40xviid.net-fff)](mailto:support@xviid.net?subject=%5BDisgester%20Support%5D%20Your%20Issues)
+<br>
+[![Security](https://img.shields.io/badge/Security-security%40xviid.net-fff)](mailto:security@xviid.net?subject=%5BDisgester%20Security%5D%20Your%20Issues)
+
 <b>Find Us On<b>
 
 [![Twitter](https://img.shields.io/static/v1?label=Twitter&logo=twitter&style=social&message=@officialxviid)](https://twitter.com/officialxviid)
