@@ -10,8 +10,8 @@
 <br>
 [![Trakteer](https://img.shields.io/static/v1?label=Trakteer&message=xviid&color=ffffff&labelColor=DB2935)](https://trakteer.id/xviid)
 
-<b>Find Us<b>
+<b>Find Us On<b>
 
-[![](https://img.shields.io/static/v1?label=follow&logo=twitter&style=social&message=@officialxviid)](https://twitter.com/officialxviid)
+[![Twitter](https://img.shields.io/static/v1?label=Twitter&logo=twitter&style=social&message=@officialxviid)](https://twitter.com/officialxviid)
 <br>
-[![](https://img.shields.io/static/v1?label=follow&logo=instagram&style=social&message=@officialxviid)](https://instagram.com/officialxviid)
+[![Instagram](https://img.shields.io/static/v1?label=Instagram&logo=instagram&style=social&message=@officialxviid)](https://instagram.com/officialxviid)
