@@ -15,6 +15,17 @@
             </td>
         </tr>
         <tr>
+            <td style="height:14.5pt;">Admin LTE</td>
+            <td>
+                <ul>
+                    <li>2.4.18</li>
+                    <li>3.2.0</li>
+                </ul>
+            </td>
+            <td>adminlte</td>
+            <td><a href="https://github.com/ColorlibHQ/AdminLTE">Repository</a> | <a href="https://adminlte.io/">Homepage</a></td>
+        </tr>
+        <tr>
             <td style="height:14.5pt;">
                 Animate CSS
             </td>
@@ -910,6 +921,12 @@
             </td>
         </tr>
         <tr>
+            <td>SEO Dream</td>
+            <td>1.0.0</td>
+            <td>freecss-seodream</td>
+            <td><a href="https://www.free-css.com/free-css-templates/page285/seo-dream">Repository </a>| <a href="https://www.free-css.com/assets/files/free-css-templates/preview/page285/seo-dream/">Homepage</a></td>
+        </tr>
+        <tr>
             <td style="height:14.5pt;">
                 SortableJS
             </td>
@@ -921,6 +938,14 @@
             </td>
             <td>
                 <a href="https://github.com/SortableJS/Sortable">Repository </a>| <a href="https://sortablejs.github.io/Sortable/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td>SRTdash</td>
+            <td>1.0.0</td>
+            <td>srtdash</td>
+            <td>
+                <a href="https://github.com/puikinsh/srtdash-admin-dashboard">Repository </a>| <a href="https://colorlib.com/polygon/srtdash/index.html">Homepage</a>
             </td>
         </tr>
         <tr>
