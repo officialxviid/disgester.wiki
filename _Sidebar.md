@@ -2,7 +2,9 @@
 
 [![CI4Favicon](https://img.shields.io/static/v1?label=officialxviid&logo=github&message=ci4favicon)](https://github.com/officialxviid/ci4favicon)
 <br>
-[![CI4SEO](https://img.shields.io/static/v1?label=officialxviid&logo=github&message=ci4seo)](https://github.com/officialxviid/ci4seo)<b>Need Help?<b>
+[![CI4SEO](https://img.shields.io/static/v1?label=officialxviid&logo=github&message=ci4seo)](https://github.com/officialxviid/ci4seo)
+
+<b>Need Help?<b>
 
 [![Support](https://img.shields.io/badge/Support-support%40xviid.net-fff)](mailto:support@xviid.net?subject=%5BDisgester%20Support%5D%20Your%20Issues)
 <br>
