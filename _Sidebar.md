@@ -1,11 +1,17 @@
-**More Packages**
+<b>More Packages<b>
 
-[![CI4Favicon](https://img.shields.io/badge/officialxviid-CI4Favicon-fff)](https://github.com/officialxviid/ci4favicon)
+[![CI4Favicon](https://img.shields.io/static/v1?label=officialxviid&logo=github&message=ci4favicon)](https://github.com/officialxviid/ci4favicon)
+<br>
+[![CI4SEO](https://img.shields.io/static/v1?label=officialxviid&logo=github&message=ci4seo)](https://github.com/officialxviid/ci4seo)
 
-**Sponsors**
+<b>Sponsors<b>
  
-[![PayPal](https://img.shields.io/static/v1?label=PayPal&message=xviid&color=ffffff&labelColor=0070BA)](https://www.paypal.com/paypalme/xviid) [![Trakteer](https://img.shields.io/static/v1?label=Trakteer&message=xviid&color=ffffff&labelColor=DB2935)](https://trakteer.id/xviid)
+[![PayPal](https://img.shields.io/static/v1?label=PayPal&message=xviid&color=ffffff&labelColor=0070BA)](https://www.paypal.com/paypalme/xviid)
+<br>
+[![Trakteer](https://img.shields.io/static/v1?label=Trakteer&message=xviid&color=ffffff&labelColor=DB2935)](https://trakteer.id/xviid)
 
-**Find Us**
+<b>Find Us<b>
 
-[![](https://img.shields.io/static/v1?label=follow&logo=twitter&style=social&message=@officialxviid)](https://twitter.com/officialxviid)<br>[![](https://img.shields.io/static/v1?label=follow&logo=instagram&style=social&message=@officialxviid)](https://instagram.com/officialxviid)
+[![](https://img.shields.io/static/v1?label=follow&logo=twitter&style=social&message=@officialxviid)](https://twitter.com/officialxviid)
+<br>
+[![](https://img.shields.io/static/v1?label=follow&logo=instagram&style=social&message=@officialxviid)](https://instagram.com/officialxviid)
