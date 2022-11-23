@@ -57,6 +57,14 @@
             </td>
         </tr>
         <tr>
+            <td>A World</td>
+            <td>1.0.0</td>
+            <td>freecss-aworld</td>
+            <td>
+                <a href="https://www.free-css.com/free-css-templates/page285/a-world">Repository </a>| <a href="https://www.free-css.com/assets/files/free-css-templates/preview/page285/a-world/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
             <td style="height:14.5pt;">
                 Bootstrap Color Picker
             </td>
