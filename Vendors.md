@@ -195,7 +195,7 @@
                 1.3.4
             </td>
             <td>
-                <a href="">vendors/bs-custom-file-input</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bs-custom-file-input">vendors/bs-custom-file-input</a>
             </td>
             <td>
                 <a href="https://github.com/Johann-S/bs-custom-file-input">Repository</a> | <a href="https://bs-custom-file-input.netlify.app/">Homepage</a>
@@ -209,7 +209,7 @@
                 1.7.0
             </td>
             <td>
-                <a href="">vendors/bs-stepper</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bs-stepper">vendors/bs-stepper</a>
             </td>
             <td>
                 <a href="https://github.com/Johann-S/bs-stepper">Repository</a> | <a href="https://johann-s.github.io/bs-stepper/">Homepage</a>
@@ -223,7 +223,7 @@
                 4.0.1
             </td>
             <td>
-                <a href="">vendors/chart.js</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/chart.js">vendors/chart.js</a>
             </td>
             <td>
                 <a href="https://github.com/chartjs/Chart.js">Repository</a> | <a href="https://www.chartjs.org/">Homepage</a>
@@ -233,7 +233,7 @@
             <td style="height:14.5pt;">Codemirror</td>
             <td>6.0.1</td>
             <td>
-                <a href="">vendors/codemirror</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/codemirror">vendors/codemirror</a>
             </td>
             <td>
                 <a href="https://github.com/codemirror/basic-setup">Repository</a> | <a href="https://codemirror.net/">Homepage</a>
@@ -243,7 +243,7 @@
             <td style="height:14.5pt;">Colorlib Medical</td>
             <td>4.4.2</td>
             <td>
-                <a href="">vendors/colorlib-medical</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/colorlib-medical">vendors/colorlib-medical</a>
             </td>
             <td>
                 <a href="https://github.com/ColorlibHQ/cl-medical">Repository </a>| <a href="https://preview.colorlib.com/theme/medical/">Homepage</a>
@@ -257,7 +257,7 @@
                 1.13.1
             </td>
             <td>
-                <a href="">vendors/datatables.net-plugins</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/datatables.net-plugins">vendors/datatables.net-plugins</a>
             </td>
             <td>
                 <a href="https://github.com/DataTables/Plugins">Repository</a> | <a href="https://www.datatables.net/plug-ins/index">Homepage</a>
@@ -271,7 +271,7 @@
                 1.13.1
             </td>
             <td>
-                <a href="">vendors/datatables.net</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/datatables.net">vendors/datatables.net</a>
             </td>
             <td>
                 <a href="https://github.com/DataTables/DataTables">Repository</a> | <a href="https://www.datatables.net/">Homepage</a>
@@ -285,7 +285,7 @@
                 3.1.0
             </td>
             <td>
-                <a href="">vendors/daterangepicker</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/daterangepicker">vendors/daterangepicker</a>
             </td>
             <td>
                 <a href="https://github.com/dangrossman/daterangepicker">Repository</a> | <a href="https://www.daterangepicker.com/">Homepage</a>
@@ -306,7 +306,7 @@
                 </ul>
             </td>
             <td>
-                <a href="">vendors/dropzone</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/dropzone">vendors/dropzone</a>
             </td>
             <td>
                 <a href="https://github.com/dropzone/dropzone">Repository</a> | <a href="https://www.dropzone.dev/">Homepage</a>
@@ -320,7 +320,7 @@
                 2.18.0
             </td>
             <td>
-                <a href="">vendors/easymde</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/easymde">vendors/easymde</a>
             </td>
             <td>
                 <a href="https://github.com/Ionaru/easy-markdown-editor">Repository</a> | <a href="https://easy-markdown-editor.tk/">Homepage</a>
@@ -350,7 +350,7 @@
                 </ul>
             </td>
             <td>
-                <a href="">vendors/fontawesome</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/fontawesome">vendors/fontawesome</a>
             </td>
             <td>
                 <a href="https://github.com/FortAwesome/Font-Awesome">Repository</a> | <a href="https://fontawesome.com/">Homepage</a>
@@ -364,7 +364,7 @@
                 5.3.0
             </td>
             <td>
-                <a href="">vendors/ekko-lightbox</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/ekko-lightbox">vendors/ekko-lightbox</a>
             </td>
             <td>
                 <a href="https://github.com/ashleydw/lightbox">Repository</a> | <a href="http://ashleydw.github.io/lightbox/">Homepage</a>
@@ -378,7 +378,7 @@
                 1.0.6
             </td>
             <td>
-                <a href="">vendors/fastclick</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/fastclick">vendors/fastclick</a>
             </td>
             <td>
                 <a href="https://github.com/ftlabs/fastclick">Repository</a> | Homepage
@@ -392,7 +392,7 @@
                 2.2.4
             </td>
             <td>
-                <a href="">vendors/filterizr</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/filterizr">vendors/filterizr</a>
             </td>
             <td>
                 <a href="https://github.com/giotiskl/Filterizr">Repository</a> | <a href="https://yiotis.net/filterizr/">Homepage</a>
@@ -406,7 +406,7 @@
                 6.6.6
             </td>
             <td>
-                <a href="">vendors/flag-icons</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/flag-icons">vendors/flag-icons</a>
             </td>
             <td>
                 <a href="https://github.com/lipis/flag-icons">Repository</a> | <a href="https://flagicons.lipis.dev/">Homepage</a>
@@ -420,7 +420,7 @@
                 4.2.3
             </td>
             <td>
-                <a href="">vendors/flot</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/flot">vendors/flot</a>
             </td>
             <td>
                 <a href="https://github.com/flot/flot">Repository</a> | <a href="http://www.flotcharts.org/">Homepage</a>
@@ -434,7 +434,7 @@
                 5.11.3
             </td>
             <td>
-                <a href="">vendors/fullcalendar</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/fullcalendar">vendors/fullcalendar</a>
             </td>
             <td>
                 <a href="https://github.com/fullcalendar/fullcalendar">Repository</a> | <a href="https://fullcalendar.io/">Homepage</a>
@@ -448,7 +448,7 @@
                 0.4.25
             </td>
             <td>
-                <a href="">vendors/gmaps</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/gmaps">vendors/gmaps</a>
             </td>
             <td>
                 <a href="https://github.com/HPNeo/gmaps">Repository</a> | <a href="https://hpneo.dev/gmaps/">Homepage</a>
@@ -462,7 +462,7 @@
                 0.6.1
             </td>
             <td>
-                <a href="">vendors/gps</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/gps">vendors/gps</a>
             </td>
             <td>
                 <a href="https://github.com/infusion/GPS.js">Repository</a> | <a href="https://www.xarg.org/2016/07/using-gps-with-node-js-and-javascript/">Homepage</a>
@@ -476,7 +476,7 @@
                 3.0.1
             </td>
             <td>
-                <a href="">vendors/icheck-bootstrap</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/icheck-bootstrap">vendors/icheck-bootstrap</a>
             </td>
             <td>
                 <a href="https://github.com/bantikyan/icheck-bootstrap">Repository</a> | <a href="https://bantikyan.github.io/icheck-bootstrap/">Homepage</a>
@@ -490,7 +490,7 @@
                 5.0.7
             </td>
             <td>
-                <a href="">vendors/inputmask</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/inputmask">vendors/inputmask</a>
             </td>
             <td>
                 <a href="https://github.com/RobinHerbots/Inputmask">Repository</a> | <a href="https://robinherbots.github.io/Inputmask/">Homepage</a>
@@ -504,7 +504,7 @@
                 2.3.1
             </td>
             <td>
-                <a href="">vendors/ion-rangeslider</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/ion-rangeslider">vendors/ion-rangeslider</a>
             </td>
             <td>
                 <a href="https://github.com/IonDen/ion.rangeSlider">Repository</a> | <a href="http://ionden.com/a/plugins/ion.rangeSlider/index.html">Homepage</a>
@@ -518,7 +518,7 @@
                 1.2.11
             </td>
             <td>
-                <a href="">vendors/jquery-knob</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-knob">vendors/jquery-knob</a>
             </td>
             <td>
                 <a href="https://github.com/aterrien/jQuery-Knob">Repository</a> | <a href="http://anthonyterrien.com/knob/">Homepage</a>
@@ -532,7 +532,7 @@
                 2.2.0
             </td>
             <td>
-                <a href="">vendors/jquery-mapael</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-mapael">vendors/jquery-mapael</a>
             </td>
             <td>
                 <a href="https://github.com/neveldo/jQuery-Mapael">Repository</a> | <a href="https://www.vincentbroute.fr/mapael/">Homepage</a>
@@ -546,7 +546,7 @@
                 3.1.13
             </td>
             <td>
-                <a href="">vendors/jquery-mousewheel</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-mousewheel">vendors/jquery-mousewheel</a>
             </td>
             <td>
                 <a href="https://github.com/jquery/jquery-mousewheel">Repository</a> | <a href="https://plugins.jquery.com/mousewheel/">Homepage</a>
@@ -560,7 +560,7 @@
                 2.4.0
             </td>
             <td>
-                <a href="">vendors/jquery-sparkline</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-sparkline">vendors/jquery-sparkline</a>
             </td>
             <td>
                 <a href="https://github.com/imsky/jquery.sparkline">Repository </a>| <a href="https://omnipotent.net/jquery.sparkline/#s-about">Homepage</a>
@@ -574,7 +574,7 @@
                 0.2.3
             </td>
             <td>
-                <a href="">vendors/jquery-ui-touch-punch</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-ui-touch-punch">vendors/jquery-ui-touch-punch</a>
             </td>
             <td>
                 <a href="https://github.com/furf/jquery-ui-touch-punch">Repository </a>| <a href="https://touchpunch.furf.com/">Homepage</a>
@@ -588,7 +588,7 @@
                 1.13.2
             </td>
             <td>
-                <a href="">vendors/jquery-ui</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-ui">vendors/jquery-ui</a>
             </td>
             <td>
                 <a href="https://github.com/jquery/jquery-ui">Repository </a>| <a href="https://jqueryui.com/">Homepage</a>
@@ -602,7 +602,7 @@
                 1.19.5
             </td>
             <td>
-                <a href="">vendors/jquery-validation</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-validation">vendors/jquery-validation</a>
             </td>
             <td>
                 <a href="https://github.com/jquery-validation/jquery-validation">Repository </a>| <a href="https://jqueryvalidation.org/">Homepage</a>
@@ -616,7 +616,7 @@
                 0.2.11
             </td>
             <td>
-                <a href="">vendors/jquery.scrollbar</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery.scrollbar">vendors/jquery.scrollbar</a>
             </td>
             <td>
                 <a href="https://github.com/gromo/jquery.scrollbar">Repository </a>| Homepage
@@ -637,7 +637,7 @@
                 </ul>
             </td>
             <td>
-                <a href="">vendors/jquery</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery">vendors/jquery</a>
             </td>
             <td>
                 <a href="https://github.com/jquery/jquery">Repository </a>| <a href="https://jquery.com/">Homepage</a>
@@ -651,7 +651,7 @@
                 4.1.0
             </td>
             <td>
-                <a href="">vendors/js-yaml</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/js-yaml">vendors/js-yaml</a>
             </td>
             <td>
                 <a href="https://github.com/nodeca/js-yaml">Repository </a>| <a href="http://nodeca.github.io/js-yaml/">Homepage</a>
@@ -665,7 +665,7 @@
                 3.10.1
             </td>
             <td>
-                <a href="">vendors/jszip</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jszip">vendors/jszip</a>
             </td>
             <td>
                 <a href="https://github.com/Stuk/jszip">Repository </a>| <a href="https://stuk.github.io/jszip/">Homepage</a>
@@ -679,7 +679,7 @@
                 1.3.0
             </td>
             <td>
-                <a href="">vendors/line-awesome</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/line-awesome">vendors/line-awesome</a>
             </td>
             <td>
                 <a href="https://github.com/icons8/line-awesome">Repository </a>| <a href="https://github.com/icons8/line-awesome">Homepage</a>
@@ -693,7 +693,7 @@
                 2.3.1
             </td>
             <td>
-                <a href="">vendors/list.js</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/list.js">vendors/list.js</a>
             </td>
             <td>
                 <a href="https://github.com/javve/list.js">Repository </a>| <a href="https://listjs.com/">Homepage</a>
@@ -707,7 +707,7 @@
                 1.1.0
             </td>
             <td>
-                <a href="">vendors/magnific-popup</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/magnific-popup">vendors/magnific-popup</a>
             </td>
             <td>
                 <a href="https://github.com/dimsemenov/Magnific-Popup">Repository </a>| <a href="https://dimsemenov.com/plugins/magnific-popup/">Homepage</a>
@@ -721,7 +721,7 @@
                 2.1.2
             </td>
             <td>
-                <a href="">vendors/majesticons</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/majesticons">vendors/majesticons</a>
             </td>
             <td>
                 <a href="https://github.com/halfmage/majesticons">Repository </a>| <a href="https://www.majesticons.com/">Homepage</a>
@@ -735,7 +735,7 @@
                 0.1.3
             </td>
             <td>
-                <a href="">vendors/markdown-it-fence</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/markdown-it-fence">vendors/markdown-it-fence</a>
             </td>
             <td>
                 <a href="https://github.com/geekplux/markdown-it-fence">Repository </a>| Homepage
@@ -749,7 +749,7 @@
                 0.0.10
             </td>
             <td>
-                <a href="">vendors/markvis-bar</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/markvis-bar">vendors/markvis-bar</a>
             </td>
             <td>
                 <a href="https://github.com/geekplux/markvis-bar">Repository </a>| <a href="https://markvis.js.org/">Homepage</a>
@@ -763,7 +763,7 @@
                 0.0.7
             </td>
             <td>
-                <a href="">vendors/markvis-line</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/markvis-line">vendors/markvis-line</a>
             </td>
             <td>
                 <a href="https://github.com/geekplux/markvis-line">Repository </a>| <a href="https://markvis.js.org/">Homepage</a>
@@ -777,7 +777,7 @@
                 0.0.6
             </td>
             <td>
-                <a href="">vendors/markvis-pie</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/markvis-pie">vendors/markvis-pie</a>
             </td>
             <td>
                 <a href="https://github.com/geekplux/markvis-pie">Repository </a>| <a href="https://markvis.js.org/">Homepage</a>
@@ -791,7 +791,7 @@
                 0.0.12
             </td>
             <td>
-                <a href="">vendors/markvis</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/markvis">vendors/markvis</a>
             </td>
             <td>
                 <a href="https://github.com/geekplux/markvis">Repository </a>| <a href="https://markvis.js.org/">Homepage</a>
@@ -805,7 +805,7 @@
                 1.12.0
             </td>
             <td>
-                <a href="">vendors/material-icons</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/material-icons">vendors/material-icons</a>
             </td>
             <td>
                 <a href="https://github.com/marella/material-icons">Repository </a>| <a href="https://marella.me/material-icons/demo/">Homepage</a>
@@ -819,7 +819,7 @@
                 0.2.14
             </td>
             <td>
-                <a href="">vendors/material-symbols</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/material-symbols">vendors/material-symbols</a>
             </td>
             <td>
                 <a href="https://github.com/marella/material-symbols">Repository </a>| <a href="https://marella.me/material-symbols/demo/">Homepage</a>
@@ -833,7 +833,7 @@
                 2.3.0
             </td>
             <td>
-                <a href="">vendors/mingcute_icon</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/mingcute_icon">vendors/mingcute_icon</a>
             </td>
             <td>
                 <a href="https://github.com/Richard9394/MingCute">Repository </a>| <a href="https://www.mingcute.com/">Homepage</a>
@@ -847,7 +847,7 @@
                 2.29.4
             </td>
             <td>
-                <a href="">vendors/moment</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/moment">vendors/moment</a>
             </td>
             <td>
                 <a href="https://github.com/moment/moment">Repository </a>| <a href="https://momentjs.com/">Homepage</a>
@@ -861,7 +861,7 @@
                 0.7.19
             </td>
             <td>
-                <a href="">vendors/offline-js</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/offline-js">vendors/offline-js</a>
             </td>
             <td>
                 <a href="https://github.com/HubSpot/offline">Repository </a>| <a href="https://github.hubspot.com/offline/docs/welcome/">Homepage</a>
@@ -875,7 +875,7 @@
                 2.0.1
             </td>
             <td>
-                <a href="">vendors/overlayscrollbars</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/overlayscrollbars">vendors/overlayscrollbars</a>
             </td>
             <td>
                 <a href="https://github.com/KingSora/OverlayScrollbars">Repository </a>| <a href="https://kingsora.github.io/OverlayScrollbars/">Homepage</a>
@@ -889,7 +889,7 @@
                 2.3.4
             </td>
             <td>
-                <a href="">vendors/owl.carousel</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/owl.carousel">vendors/owl.carousel</a>
             </td>
             <td>
                 <a href="https://github.com/OwlCarousel2/OwlCarousel2">Repository </a>| <a href="http://owlcarousel2.github.io/OwlCarousel2/">Homepage</a>
@@ -903,7 +903,7 @@
                 0.2.6
             </td>
             <td>
-                <a href="">vendors/pdfmake</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/pdfmake">vendors/pdfmake</a>
             </td>
             <td>
                 <a href="https://github.com/bpampuch/pdfmake">Repository </a>| <a href="http://pdfmake.org/">Homepage</a>
@@ -917,7 +917,7 @@
                 3.7.2
             </td>
             <td>
-                <a href="">vendors/plyr</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/plyr">vendors/plyr</a>
             </td>
             <td>
                 <a href="https://github.com/sampotts/plyr">Repository </a>| <a href="https://plyr.io/">Homepage</a>
@@ -931,7 +931,7 @@
                 11.0.5
             </td>
             <td>
-                <a href="">vendors/popmotion</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/popmotion">vendors/popmotion</a>
             </td>
             <td>
                 <a href="https://github.com/Popmotion/popmotion">Repository </a>| <a href="https://popmotion.io/">Homepage</a>
@@ -945,7 +945,7 @@
                 2.3.0
             </td>
             <td>
-                <a href="">vendors/raphael</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/raphael">vendors/raphael</a>
             </td>
             <td>
                 <a href="https://github.com/DmitryBaranovskiy/raphael">Repository </a>| <a href="https://dmitrybaranovskiy.github.io/raphael/">Homepage</a>
@@ -966,7 +966,7 @@
                 </ul>
             </td>
             <td>
-                <a href="">vendors/select2</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/select2">vendors/select2</a>
             </td>
             <td>
                 <a href="https://github.com/select2/select2">Repository </a>| <a href="https://select2.org/">Homepage</a>
@@ -976,7 +976,7 @@
             <td>SEO Dream</td>
             <td>1.0.0</td>
             <td>
-                <a href="">vendors/freecss-seodream</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/freecss-seodream">vendors/freecss-seodream</a>
             </td>
             <td><a href="https://www.free-css.com/free-css-templates/page285/seo-dream">Repository </a>| <a href="https://www.free-css.com/assets/files/free-css-templates/preview/page285/seo-dream/">Homepage</a></td>
         </tr>
@@ -988,7 +988,7 @@
                 1.15.0
             </td>
             <td>
-                <a href="">vendors/sortablejs</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/sortablejs">vendors/sortablejs</a>
             </td>
             <td>
                 <a href="https://github.com/SortableJS/Sortable">Repository </a>| <a href="https://sortablejs.github.io/Sortable/">Homepage</a>
@@ -997,7 +997,9 @@
         <tr>
             <td>SRTdash</td>
             <td>1.0.0</td>
-            <td><a href="">vendors/srtdash</a></td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/srtdash">vendors/srtdash</a>
+            </td>
             <td>
                 <a href="https://github.com/puikinsh/srtdash-admin-dashboard">Repository </a>| <a href="https://colorlib.com/polygon/srtdash/index.html">Homepage</a>
             </td>
@@ -1010,7 +1012,7 @@
                 0.8.20
             </td>
             <td>
-                <a href="">vendors/summernote</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/summernote">vendors/summernote</a>
             </td>
             <td>
                 <a href="https://github.com/summernote/summernote">Repository </a>| <a href="https://summernote.org/">Homepage</a>
@@ -1024,7 +1026,7 @@
                 11.6.9
             </td>
             <td>
-                <a href="">vendors/sweetalert2</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/sweetalert2">vendors/sweetalert2</a>
             </td>
             <td>
                 <a href="https://github.com/sweetalert2/sweetalert2">Repository </a>| <a href="https://sweetalert2.github.io/">Homepage</a>
@@ -1038,7 +1040,7 @@
                 6.2.0
             </td>
             <td>
-                <a href="">vendors/tinymce</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/tinymce">vendors/tinymce</a>
             </td>
             <td>
                 <a href="https://github.com/tinymce/tinymce">Repository </a>| <a href="https://www.tiny.cloud/">Homepage</a>
@@ -1052,7 +1054,7 @@
                 2.1.4
             </td>
             <td>
-                <a href="">vendors/toastr</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/toastr">vendors/toastr</a>
             </td>
             <td>
                 <a href="https://github.com/CodeSeven/toastr">Repository </a>| <a href="http://www.toastrjs.com/">Homepage</a>
@@ -1066,7 +1068,7 @@
                 1.6.22
             </td>
             <td>
-                <a href="">vendors/uplot</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/uplot">vendors/uplot</a>
             </td>
             <td>
                 <a href="https://github.com/leeoniya/uPlot">Repository</a> | <a href="https://leeoniya.github.io/uPlot/bench/uPlot.html">Homepage</a>
@@ -1080,7 +1082,7 @@
                 1.0.2
             </td>
             <td>
-                <a href="">vendors/watermark</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/watermark">vendors/watermark</a>
             </td>
             <td>
                 <a href="https://github.com/lelinhtinh/watermark">Repository </a>| <a href="https://lelinhtinh.github.io/watermark/">Homepage</a>
@@ -1088,13 +1090,13 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
-                Webfontloader
+                Web Font Loader
             </td>
             <td>
                 1.6.28
             </td>
             <td>
-                <a href="">vendors/webfontloader</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/webfontloader">vendors/webfontloader</a>
             </td>
             <td>
                 <a href="https://github.com/typekit/webfontloader">Repository </a>| Homepage
