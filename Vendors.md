@@ -23,7 +23,7 @@
                 </ul>
             </td>
             <td>
-               <a href="">vendors/adminlte</a>
+               <a href="https://github.com/officialxviid/disgester/tree/master/vendors/adminlte">vendors/adminlte</a>
             </td>
             <td><a href="https://github.com/ColorlibHQ/AdminLTE">Repository</a> | <a href="https://adminlte.io/">Homepage</a></td>
         </tr>
@@ -35,7 +35,7 @@
                 4.1.1
             </td>
             <td>
-                <a href="">vendors/animate.css</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/animate.css">vendors/animate.css</a>
             </td>
             <td>
                 <a href="https://github.com/animate-css/animate.css">Repository</a> | <a href="https://animate.style/">Homepage</a>
@@ -49,7 +49,7 @@
                 3.2.1
             </td>
             <td>
-                <a href="">vendors/animejs</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/animejs">vendors/animejs</a>
             </td>
             <td>
                 <a href="https://github.com/juliangarnier/anime">Repository</a> | <a href="https://animejs.com/">Homepage</a>
@@ -63,17 +63,17 @@
                 2.3.4
             </td>
             <td>
-                <a href="">vendors/aos</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/aos">vendors/aos</a>
             </td>
             <td>
                 <a href="https://github.com/michalsnik/aos">Repository</a> | <a href="http://michalsnik.github.io/aos/">Homepage</a>
             </td>
         </tr>
         <tr>
-            <td>A World</td>
+            <td>A World Template</td>
             <td>1.0.0</td>
             <td>
-                <a href="">vendors/freecss-aworld</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/freecss-aworld">vendors/freecss-aworld</a>
             </td>
             <td>
                 <a href="https://www.free-css.com/free-css-templates/page285/a-world">Repository </a>| <a href="https://www.free-css.com/assets/files/free-css-templates/preview/page285/a-world/">Homepage</a>
@@ -87,10 +87,24 @@
                 3.4.0
             </td>
             <td>
-                <a href="">vendors/bootstrap-colorpicker</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap-colorpicker">vendors/bootstrap-colorpicker</a>
             </td>
             <td>
                 <a href="https://github.com/itsjavi/bootstrap-colorpicker">Repository</a> | <a href="https://itsjavi.com/bootstrap-colorpicker/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                Bootstrap Icons
+            </td>
+            <td>
+                3.1.3
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap-icons">vendors/bootstrap-icons</a>
+            </td>
+            <td>
+                <a href="https://github.com/twbs/icons">Repository</a> | <a href="https://icons.getbootstrap.com/">Homepage</a>
             </td>
         </tr>
         <tr>
@@ -101,7 +115,7 @@
                 3.1.3
             </td>
             <td>
-                <a href="">vendors/bootstrap-notify</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap-notify">vendors/bootstrap-notify</a>
             </td>
             <td>
                 <a href="https://github.com/mouse0270/bootstrap-notify">Repository</a> | <a href="http://bootstrap-notify.remabledesigns.com/">Homepage</a>
@@ -115,7 +129,7 @@
                 11.0.2
             </td>
             <td>
-                <a href="">vendors/bootstrap-slider</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap-slider">vendors/bootstrap-slider</a>
             </td>
             <td>
                 <a href="https://github.com/seiyria/bootstrap-slider">Repository</a> | <a href="https://seiyria.com/bootstrap-slider/">Homepage</a>
@@ -129,7 +143,7 @@
                 3.4.0
             </td>
             <td>
-                <a href="">vendors/bootstrap-switch</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap-switch">vendors/bootstrap-switch</a>
             </td>
             <td>
                 <a href="https://github.com/Bttstrp/bootstrap-switch">Repository</a> | Homepage
@@ -153,7 +167,7 @@
                 </ul>
             </td>
             <td>
-                <a href="">vendors/bootstrap</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap">vendors/bootstrap</a>
             </td>
             <td>
                 <a href="https://github.com/twbs/bootstrap">Repository</a> | <a href="https://getbootstrap.com/">Homepage</a>
