@@ -869,6 +869,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Org Chart
+            </td>
+            <td>
+                3.1.3
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/orgchart">vendors/orgchart</a>
+            </td>
+            <td>
+                <a href="https://github.com/dabeng/OrgChart">Repository </a>| <a href="https://dabeng.github.io/OrgChart/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Overlay Scrollbars
             </td>
             <td>
