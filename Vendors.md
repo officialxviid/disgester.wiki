@@ -293,7 +293,7 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
-                Dropzpne
+                Dropzone
             </td>
             <td>
                 <ul>
