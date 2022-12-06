@@ -414,6 +414,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Floating UI (Popper v2)
+            </td>
+            <td>
+                1.0.3
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/floating-ui">vendors/floating-ui</a>
+            </td>
+            <td>
+                <a href="https://github.com/floating-ui/floating-ui">Repository </a>| <a href="https://floating-ui.com/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Flot
             </td>
             <td>
@@ -949,6 +963,20 @@
             </td>
             <td>
                 <a href="https://github.com/Popmotion/popmotion">Repository </a>| <a href="https://popmotion.io/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                Popper JS
+            </td>
+            <td>
+                2.11.6
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/popperjs">vendors/popperjs</a>
+            </td>
+            <td>
+                <a href="https://github.com/floating-ui/popper.js.org">Repository </a>| <a href="https://popper.js.org/">Homepage</a>
             </td>
         </tr>
         <tr>
