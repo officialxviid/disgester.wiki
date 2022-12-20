@@ -687,6 +687,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Leaflet
+            </td>
+            <td>
+                1.9.3
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/leaflet">vendors/leaflet</a>
+            </td>
+            <td>
+                <a href="https://github.com/Leaflet/Leaflet">Repository </a>| <a href="https://leafletjs.com/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Line Awesome
             </td>
             <td>
@@ -696,7 +710,7 @@
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/line-awesome">vendors/line-awesome</a>
             </td>
             <td>
-                <a href="https://github.com/icons8/line-awesome">Repository </a>| <a href="https://github.com/icons8/line-awesome">Homepage</a>
+                <a href="https://github.com/icons8/line-awesome">Repository </a>| <a href="https://icons8.com/line-awesome">Homepage</a>
             </td>
         </tr>
         <tr>
