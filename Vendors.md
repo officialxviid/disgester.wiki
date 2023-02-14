@@ -498,6 +498,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                imagesLoaded
+            </td>
+            <td>
+                5.0.0
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/imagesloaded">vendors/imagesloaded</a>
+            </td>
+            <td>
+                <a href="https://github.com/desandro/imagesloaded">Repository</a> | <a href="https://imagesloaded.desandro.com/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Inputmask
             </td>
             <td>
@@ -564,6 +578,20 @@
             </td>
             <td>
                 <a href="https://github.com/jquery/jquery-mousewheel">Repository</a> | <a href="https://plugins.jquery.com/mousewheel/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                jQuery Nice Select
+            </td>
+            <td>
+                1.1.0
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-nice-select">vendors/jquery-nice-select</a>
+            </td>
+            <td>
+                <a href="https://github.com/hernansartorio/jquery-nice-select">Repository</a> | <a href="https://jqueryniceselect.hernansartorio.com/">Homepage</a>
             </td>
         </tr>
         <tr>
@@ -1090,6 +1118,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Swiper
+            </td>
+            <td>
+                9.0.5
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/swiper">vendors/swiper</a>
+            </td>
+            <td>
+                <a href="https://github.com/nolimits4web/swiper">Repository</a> | <a href="https://swiperjs.com/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Tiny MCE
             </td>
             <td>
@@ -1156,6 +1198,20 @@
             </td>
             <td>
                 <a href="https://github.com/typekit/webfontloader">Repository </a>| Homepage
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                WOW
+            </td>
+            <td>
+                1.3.0
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/wow">vendors/wow</a>
+            </td>
+            <td>
+                <a href="https://github.com/graingert/WOW">Repository</a> | <a href="https://wowjs.uk/">Homepage</a>
             </td>
         </tr>
     </tbody>
