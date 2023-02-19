@@ -251,6 +251,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Color Translator
+            </td>
+            <td>
+                1.10.2
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/colortranslator">vendors/colortranslator</a>
+            </td>
+            <td>
+                <a href="https://github.com/elchininet/ColorTranslator">Repository</a> | <a href="https://elchininet.github.io/ColorTranslator/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 DataTables Plugins
             </td>
             <td>
@@ -1019,6 +1033,20 @@
             </td>
             <td>
                 <a href="https://github.com/floating-ui/popper.js.org">Repository </a>| <a href="https://popper.js.org/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                Prism
+            </td>
+            <td>
+                1.29.0
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/prism">vendors/prism</a>
+            </td>
+            <td>
+                <a href="https://github.com/PrismJS/prism">Repository</a> | <a href="https://prismjs.com/">Homepage</a>
             </td>
         </tr>
         <tr>
