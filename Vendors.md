@@ -265,6 +265,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Core Navigation (Corenav)
+            </td>
+            <td>
+                1.1.7
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/corenav">vendors/corenav</a>
+            </td>
+            <td>
+                <a href="https://github.com/adamnurdin01/corenav">Repository</a> | <a href="http://corenav.anurdin.net/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 DataTables Plugins
             </td>
             <td>
