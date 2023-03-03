@@ -945,7 +945,14 @@
                 Material Icons
             </td>
             <td>
-                1.12.0
+                <ul>
+                    <li>
+                        1.12.0
+                    </li>
+                    <li>
+                        1.13.2
+                    </li>
+                </ul>
             </td>
             <td>
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/material-icons">vendors/material-icons</a>
@@ -1243,6 +1250,20 @@
             </td>
             <td>
                 <a href="https://github.com/nolimits4web/swiper">Repository</a> | <a href="https://swiperjs.com/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                Themify Icon
+            </td>
+            <td>
+                1.0.1
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/themify-icons">vendors/themify-icons</a>
+            </td>
+            <td>
+                <a href="https://github.com/lykmapipo/themify-icons">Repository </a>| <a href="https://themify.me/themify-icons">Homepage</a>
             </td>
         </tr>
         <tr>
