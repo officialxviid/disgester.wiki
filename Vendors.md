@@ -1324,6 +1324,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Waves
+            </td>
+            <td>
+                0.7.6
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/waves">vendors/waves</a>
+            </td>
+            <td>
+                <a href="https://github.com/fians/Waves">Repository </a>| <a href="http://fian.my.id/Waves/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Web Font Loader
             </td>
             <td>
