@@ -487,7 +487,11 @@
                 Fullcalendar
             </td>
             <td>
-                5.11.3
+                
+                <ul>
+                    <li>5.11.3</li>
+                    <li>6.1.4</li>
+                </ul>
             </td>
             <td>
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/fullcalendar">vendors/fullcalendar</a>
@@ -634,6 +638,20 @@
             </td>
             <td>
                 <a href="https://github.com/hernansartorio/jquery-nice-select">Repository</a> | <a href="https://jqueryniceselect.hernansartorio.com/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                jQuery Slim Scroll
+            </td>
+            <td>
+                1.3.8
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jquery-slimscroll">vendors/jquery-slimscroll</a>
+            </td>
+            <td>
+                <a href="https://github.com/rochal/jQuery-slimScroll">Repository</a> | <a href="http://rocha.la/jQuery-slimScroll">Homepage</a>
             </td>
         </tr>
         <tr>
@@ -1089,6 +1107,20 @@
             </td>
             <td>
                 <a href="https://github.com/DmitryBaranovskiy/raphael">Repository </a>| <a href="https://dmitrybaranovskiy.github.io/raphael/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                Screenfull
+            </td>
+            <td>
+                6.0.2
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/screenfull">vendors/screenfull</a>
+            </td>
+            <td>
+                <a href="https://github.com/sindresorhus/screenfull">Repository </a>| <a href="https://sindresorhus.com/screenfull/">Homepage</a>
             </td>
         </tr>
         <tr>
