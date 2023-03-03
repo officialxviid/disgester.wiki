@@ -203,6 +203,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Bootstrap Datepicker
+            </td>
+            <td>
+                1.9.0
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/bootstrap-datepicker">vendors/bootstrap-datepicker</a>
+            </td>
+            <td>
+                <a href="https://github.com/uxsolutions/bootstrap-datepicker">Repository</a> | <a href="https://bootstrap-datepicker.readthedocs.io/en/latest/index.html">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Bootstrap Stepper
             </td>
             <td>
