@@ -487,7 +487,6 @@
                 Fullcalendar
             </td>
             <td>
-                
                 <ul>
                     <li>5.11.3</li>
                     <li>6.1.4</li>
