@@ -543,6 +543,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Ihavecookies
+            </td>
+            <td>
+                0.3.2
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/ihavecookies">vendors/ihavecookies</a>
+            </td>
+            <td>
+                <a href="https://github.com/ketanmistry/ihavecookies">Repository</a> | <a href="https://iamketan.design/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 imagesLoaded
             </td>
             <td>
@@ -581,6 +595,20 @@
             </td>
             <td>
                 <a href="https://github.com/IonDen/ion.rangeSlider">Repository</a> | <a href="http://ionden.com/a/plugins/ion.rangeSlider/index.html">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
+                Jarallax
+            </td>
+            <td>
+                2.1.3
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/jarallax">vendors/jarallax</a>
+            </td>
+            <td>
+                <a href="https://github.com/nk-o/jarallax">Repository</a> | <a href="https://jarallax.nkdev.info/">Homepage</a>
             </td>
         </tr>
         <tr>
