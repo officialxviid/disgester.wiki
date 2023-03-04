@@ -1246,7 +1246,10 @@
                 Swiper
             </td>
             <td>
-                9.0.5
+                <ul>
+                    <li>9.0.5</li>
+                    <li>9.1.0</li>
+                </ul>
             </td>
             <td>
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/swiper">vendors/swiper</a>
