@@ -1235,7 +1235,10 @@
                 Sweetalert2
             </td>
             <td>
-                11.6.9
+                <ul>
+                    <li>11.6.9</li>
+                    <li>11.7.3</li>
+                </ul>
             </td>
             <td>
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/sweetalert2">vendors/sweetalert2</a>
