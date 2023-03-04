@@ -234,7 +234,10 @@
                 Chart.js
             </td>
             <td>
-                4.0.1
+                <ul>
+                    <li>4.0.1</li>
+                    <li>4.2.1</li>
+                </ul>
             </td>
             <td>
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/chart.js">vendors/chart.js</a>
