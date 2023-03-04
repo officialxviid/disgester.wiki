@@ -373,6 +373,20 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
+                Ekko Lightbox
+            </td>
+            <td>
+                5.3.0
+            </td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/ekko-lightbox">vendors/ekko-lightbox</a>
+            </td>
+            <td>
+                <a href="https://github.com/ashleydw/lightbox">Repository</a> | <a href="http://ashleydw.github.io/lightbox/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">
                 Font Awesome
             </td>
             <td>
@@ -403,16 +417,16 @@
         </tr>
         <tr>
             <td style="height:14.5pt;">
-                Lightbox
+                Lightbox2
             </td>
             <td>
-                5.3.0
+                2.11.4
             </td>
             <td>
-                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/ekko-lightbox">vendors/ekko-lightbox</a>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/lightbox2">vendors/lightbox2</a>
             </td>
             <td>
-                <a href="https://github.com/ashleydw/lightbox">Repository</a> | <a href="http://ashleydw.github.io/lightbox/">Homepage</a>
+                <a href="https://github.com/lokesh/lightbox2">Repository</a> | <a href="https://lokeshdhakar.com/projects/lightbox2/">Homepage</a>
             </td>
         </tr>
         <tr>
