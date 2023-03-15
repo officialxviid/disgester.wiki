@@ -281,6 +281,16 @@
             </td>
         </tr>
         <tr>
+            <td style="height:14.5pt;">Color Schema</td>
+            <td>0.2.3</td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/color-schema">vendors/color-schema</a>
+            </td>
+            <td>
+                <a href="https://github.com/antvis/color-schema">Repository </a>| <a href="https://ant.design/docs/spec/colors">Homepage</a>
+            </td>
+        </tr>
+        <tr>
             <td style="height:14.5pt;">
                 Core Navigation (Corenav)
             </td>
@@ -1205,6 +1215,16 @@
                 <a href="https://github.com/officialxviid/disgester/tree/master/vendors/freecss-seodream">vendors/freecss-seodream</a>
             </td>
             <td><a href="https://www.free-css.com/free-css-templates/page285/seo-dream">Repository </a>| <a href="https://www.free-css.com/assets/files/free-css-templates/preview/page285/seo-dream/">Homepage</a></td>
+        </tr>
+        <tr>
+            <td style="height:14.5pt;">Smart Color</td>
+            <td>0.2.1</td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/smart-color">vendors/smart-color</a>
+            </td>
+            <td>
+                <a href="https://github.com/antvis/smart-color">Repository </a>| <a href="https://antv.vision/smart-color/">Homepage</a>
+            </td>
         </tr>
         <tr>
             <td style="height:14.5pt;">
