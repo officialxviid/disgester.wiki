@@ -440,6 +440,16 @@
             </td>
         </tr>
         <tr>
+            <td style="height:14.5pt;">Lightgallery.js</td>
+            <td>1.4.0</td>
+            <td>
+                <a href="https://github.com/officialxviid/disgester/tree/master/vendors/lightgallery.js">vendors/lightgallery.js</a>
+            </td>
+            <td>
+                <a href="https://github.com/sachinchoolur/lightgallery.js">Repository </a>| <a href="https://sachinchoolur.github.io/lightgallery.js/">Homepage</a>
+            </td>
+        </tr>
+        <tr>
             <td style="height:14.5pt;">
                 Fast Click
             </td>
